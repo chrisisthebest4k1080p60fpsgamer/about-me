@@ -1,0 +1,11 @@
+.App {
+  font-family: Fantasy;
+  text-align: center;
+  background: green;
+}
+.title {
+  color: blue;
+}
+.sub {
+  color: red;
+}
